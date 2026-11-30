@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+*.dist
+*.egg-info/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+.envrc
+
+# Selenium / Chrome driver binaries
+chromedriver
+chromedriver.exe
